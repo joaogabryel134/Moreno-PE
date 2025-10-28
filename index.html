@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Melhorar a Qualidade de Vida — Moreno, PE</title>
+  <meta name="description" content="Dicas práticas e ações comunitárias para melhorar a qualidade de vida em Moreno (PE): saúde, mobilidade, meio ambiente, lazer e participação." />
+  <style>
+    :root {
+      --bg: #f7fbfc;
+      --card: #ffffff;
+      --muted: #6b7280;
+      --accent: #0ea5a4;
+      --accent-2: #0b7285;
+      --good: #16a34a;
+      --danger: #ef4444;
+      --glass: rgba(255,255,255,0.6);
+      --radius: 14px;
+      --fw-regular: 400;
+      --fw-bold: 700;
+      --max-width: 1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, var(--bg), #eef8f8 60%);
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      line-height: 1.45;
+      padding: 32px 16px;
+      display: flex;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      background: transparent;
+    }
+
+    header {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 20px;
+      box-shadow: 0 6px 18px rgba(11, 40, 45, 0.12);
+    }
+
+    h1 { font-size: 1.5rem; margin: 0; }
+    p.lead { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
+
+    nav { display: flex; gap: 12px; align-items: center; }
+    .btn { background: var(--card); border: 1px solid rgba(15,23,42,0.06); padding: 8px 12px; border-radius: 10px; cursor: pointer; }
+    .btn.primary { background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: white; border: none; }
+
+    main { display: grid; grid-template-columns: 1fr 360px; gap: 20px; }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: 0 6px 20px rgba(14,22,30,0.06);
+    }
+
+    .hero { display: flex; gap: 18px; align-items: flex-start; }
+    .hero .text { flex: 1; }
+
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px; }
+
+    h2 { font-size: 1.05rem; margin: 0 0 10px; }
+    ul.tips { padding: 0; margin: 0; list-style: none; }
+    li.tip { padding: 8px 10px; border-radius: 12px; background: linear-gradient(180deg, rgba(14,22,30,0.02), transparent); margin-bottom: 8px; }
+    .tip strong { display: block; }
+    .small { font-size: 0.88rem; color: var(--muted); }
+
+    aside .card + .card { margin-top: 12px; }
+    .progress {
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #e6f8f7, #f3f9f9);
+      overflow: hidden;
+    }
+    .progress > span {
+      display: block;
+      height: 100%;
+      width: 50%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    }
+
+    footer { margin-top: 18px; color: var(--muted); font-size: 0.9rem; text-align: center; }
+
+    @media (max-width: 980px) {
+      main { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { padding: 8mm; background: white; }
+      header, aside { display: none; }
+      main { grid-template-columns: 1fr; }
+    }
+
+    .muted { color: var(--muted); }
+    .center { text-align: center; }
+    .pill { display: inline-block; padding: 6px 10px; border-radius: 999px; background: var(--glass); font-weight: 600; }
+    a { color: var(--accent-2); text-decoration: none; }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <h1>Melhorar a Qualidade de Vida — Moreno, PE</h1>
+          <p class="lead">Ideias práticas, acessíveis e acionáveis para fortalecer saúde, mobilidade e comunidade local.</p>
+        </div>
+      </div>
+      <nav>
+        <button class="btn" onclick="window.print()">Imprimir</button>
+        <a class="btn primary" href="#acoes">Começar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="card hero" aria-labelledby="hero-title">
+          <div class="text">
+            <h2 id="hero-title"><mark>O que este site oferece</mark></h2>
+            <p class="small"><strong>Conjunto de recomendações práticas e planos simples para melhorar a qualidade de vida pensando na realidade de cidades pequenas e regiões metropolitanas próximas — como as que circundam Recife. São ações que cidadãos, lideranças locais e organizações podem adaptar.</strong></p>
+
+            <div class="grid">
+              <div>
+                <h3 style="margin-top:10px"><mark>Saúde e bem-estar</mark></h3>
+                <ul class="tips">
+                  <li class="tip"><strong>Atividade física regular</strong><span class="small"><strong>Caminhadas em grupo, aulas ao ar livre e circuitos em praças públicas.</strong></span></li>
+                  <li class="tip"><strong>Prevenção</strong><span class="small"><strong>Campanhas de vacinação e acompanhamento de hipertensão e diabetes com agentes comunitários.</strong></span></li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 style="margin-top:10px"><mark>Alimentação</mark></h3>
+                <ul class="tips">
+                  <li class="tip"><strong>Feiras e hortas comunitárias</strong><span class="small"><strong>Incentivar hortas em terrenos ociosos e compras coletivas de alimentos frescos.</strong></span></li>
+                  <li class="tip"><strong>Oficinas</strong><span class="small"><strong>Aulas sobre preparo de refeições nutritivas e baratas.</strong></span></li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="margin-top:12px;">
+              <h3>Mobilidade & segurança</h3>
+              <ul class="tips">
+                <li class="tip"><strong>Rotas seguras a pé e de bicicleta</strong><span class="small"><strong>Mapear rotas escolares e criar faixas e placas para reduzir velocidade em trechos críticos.</strong></span></li>
+                <li class="tip"><strong>Transporte acessível</strong><span class="small"><strong>Melhorar a integração entre bairros e centros de saúde e educação com horários alinhados.</strong></span></li>
+              </ul>
+              <img src="img/onibus.png" alt="Ônibus urbano em Moreno" style="width:50%; height:auto; border-radius:12px; margin-top:8px;">
+            </div>
+          </div>
+        </div>
+
+        <div id="acoes" class="card" style="margin-top:14px">
+          <h2><mark><strong>Plano em 4 passos (rápido e aplicável)</strong></mark></h2>
+          <ol>
+            <li><strong>Mapear necessidades</strong> — Reúna representantes de famílias, saúde, escolas e lojistas para listar problemas e prioridades (transporte, insegurança, iluminação etc.).</li>
+            <li><strong>Pequenas intervenções</strong> — Foco em ações de baixo custo: mutirões de limpeza, manutenção de praças, pintura de faixas e plantio de árvores.</li>
+            <li><strong>Projetos comunitários</strong> — Hortas, grupos de caminhada, oficinas de emprego e aulas de culinária saudável. Procure parcerias com ONGs e universidades locais.</li>
+            <li><strong>Monitore e ajuste</strong> — Use pesquisas simples com moradores e indicadores (redução de faltas na escola, melhoria na percepção de segurança) para ajustar ações.</li>
+          </ol>
+          <img src="img/praça.jpg" alt="Praça arborizada de Moreno" style="width:50%; height:auto; border-radius:12px; margin-top:8px;">
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2><mark>Ideias de projetos locais</mark></h2>
+          <ul>
+            <li>Programa de caminhadas matinais com voluntários para incentivar exercício e convivência.</li>
+            <li>Feira mensal de produtores locais com espaço para oficinas e serviços de saúde rápidos (triagem de pressão).</li>
+            <li>Oficinas de alfabetização digital para idosos e pontos de acesso Wi-Fi em equipamentos públicos.</li>
+            <li>Campanhas de coleta seletiva e pontos de compostagem comunitária.</li>
+          </ul>
+        </div>
+
+        <h3>Acesse o link para mais dados de Moreno-PE:</h3>
+        <a href="https://bit.ly/3IU6T5G" target="_blank" rel="external">Prefeitura de Moreno-PE</a>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h2 class="center"><mark>Como começar</mark></h2>
+          <p class="center small muted">Abaixo, um checklist rápido para montar sua primeira ação comunitária.</p>
+          <ul class="tips" style="margin-top:10px">
+            <li class="tip"><strong>1.</strong> Convide 10 pessoas de diferentes bairros.</li>
+            <li class="tip"><strong>2.</strong> Defina uma ação piloto (limpeza, mutirão, feira).</li>
+            <li class="tip"><strong>3.</strong> Procure apoio de uma escola ou associação local.</li>
+            <li class="tip"><strong>4.</strong> Registre e compartilhe nas redes locais para atrair voluntários.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3><mark>Indicadores simples</mark></h3>
+          <div class="small muted"><strong>Use estes para medir progresso em 3–6 meses:</strong></div>
+          <ul style="margin-top:8px">
+            <li class="small">Número de participantes nos eventos.</li>
+            <li class="small">Feedback da comunidade (curto formulário).</li>
+            <li class="small">Melhoria na iluminação e limpeza em locais prioritários.</li>
+          </ul>
+
+          <div style="margin-top:10px">
+            <div class="small muted"><strong>Progresso estimado</strong></div>
+            <div class="progress" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+              <span style="width:45%"></span>
+            </div>
+            <div class="center small" style="margin-top:6px"><strong>45%</strong> das ações do piloto concluídas (dados cenográficos)</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="center"><mark>Recursos úteis</mark></h3>
+          <p class="small muted"><strong>Contatos e serviços que costumam ajudar projetos locais:</strong></p>
+          <ul class="small">
+            <li><strong>Unidades Básicas de Saúde (UBS)</strong></li>
+            <li><strong>Escolas municipais e associações de pais</strong></li>
+            <li><strong>Cooperativas de agricultura familiar</strong></li>
+            <li><strong>Grupos de jovens e igrejas locais</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3><mark>Beiró Uchôa</mark></h3>
+          <p class="small muted"><strong>A Policlínica Dr. Beiró Uchôa é um dos principais centros de saúde de Moreno. Ela oferece atendimentos ambulatoriais, exames laboratoriais e alguns serviços de urgência. É essencial para a população, mas enfrenta desafios comuns aos serviços municipais, como:</strong></p>
+          <ul class="small">
+            <li>Falta de médicos em algumas especialidades;</li>
+            <li>Estrutura física antiga;</li>
+            <li>Filas longas e demora em marcações;</li>
+            <li>Carência de equipamentos modernos e manutenção regular;</li>
+            <li>Comunicação deficiente com os usuários (falta de site, rede social ou agenda digital).</li>
+          </ul>
+          <img src="img/beirouchoa.png" alt="Policlínica Dr. Beiró Uchôa em Moreno" style="width:50%; height:auto; border-radius:12px; margin-top:8px;">
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="small muted">
+        <h3>Desenvolvido por Vitor Gabriel, Manoel Ricardo e Thiago da Silva — siga no Instagram:</h3>
+        <h3><a href="https://instagram.com/_oitavoasesi_" target="_blank">@_oitavoasesi_</a></h3>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function() {
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', function(e) {
+          e.preventDefault();
+          const id = this.getAttribute('href').slice(1);
+          const el = document.getElementById(id);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
